@@ -100,12 +100,12 @@ const DONG={
  'Hài hiểu lầm':'Một hiểu lầm nhỏ, vì sĩ diện mà không ai chịu nói thật, nên phình to ra thành chuyện dở khóc dở cười. Người thường, việc thường: ra mắt nhà bạn gái, mừng cưới, vay tiền, khoe con với hàng xóm. Không có kẻ ác.',
  'Tự nghĩ theo ý tưởng của tôi':''}
 if(DH){for(const k in DONG)delete DONG[k];Object.assign(DONG,{
- 'ChatGPT tự chọn':'','Ngày đầu sang Đài':'lạc đường, không biết tiếng, bữa ăn đầu tiên, nhận phòng','Làm thêm, tan ca':'ca đêm, đồng nghiệp, ông chủ, lần đầu nhận lương','Gọi điện về nhà':'nói dối là ổn, mẹ đoán ra, bố cầm máy rồi im lặng','Tiền nong, tiết kiệm':'cuối tháng hết tiền, bẻ từng khoản chi, gửi tiền về','Bạn cùng phòng':'giận nhau vì chuyện nhỏ, chăm nhau lúc ốm, chia nhau bát mì','Tình yêu xa':'lệch giờ, cuộc gọi hụt, món quà gửi về','Tết xa nhà':'giao thừa trong ca làm, nồi bánh chưng ở ký túc xá','Học hành, thi cử':'nghe giảng không hiểu, thi tiếng Trung, thuyết trình','Hiểu lầm hài hước':'nói sai tiếng Trung, gọi nhầm món, đi nhầm tàu','Đồ ăn và nỗi nhớ':'nấu món mẹ hay nấu, chợ đêm, gói gia vị giấu trong vali','Về thăm quê':'về không báo trước, làng thay đổi, bố mẹ già đi','Bão, động đất, ốm đau':'ngày bão nghỉ học, một mình đi viện, người lạ giúp đỡ','Trước ngày đi':'xếp vali, bữa cơm cuối, bố chở ra sân bay','Ra trường, chọn đường':'ở lại hay về, đi xin việc, buổi phỏng vấn'})
+ 'ChatGPT tự chọn':'','Hàng xóm láng giềng':'vay đồ quên trả, hóng chuyện, nuôi chó mèo, hát karaoke','Bố mẹ và điện thoại':'gọi video chỉ thấy trán, gửi nhầm nhóm, bình luận trên mạng','Bạn bè, tiền nong':'cho vay ngại đòi, chia tiền ăn, mừng cưới bao nhiêu','Đi làm, công sở':'nhắn nhầm cho sếp, họp quên tắt mic, ngày đầu đi làm','Xóm trọ':'chung công tơ điện, mất dép, phơi nhầm đồ, chủ trọ khó tính','Yêu đương, ra mắt':'lần đầu về nhà người yêu, khen nhầm món, gặp lại người cũ','Vợ chồng son':'quỹ đen, chia việc nhà, giận nhau vì chuyện cỏn con','Chợ búa, hàng quán':'mặc cả hớ, nhận nhầm người quen, quên mang tiền','Mua hàng trên mạng':'đặt một đằng nhận một nẻo, mặc thử, đòi trả hàng','Họ hàng, ngày Tết':'hỏi lương, hỏi bao giờ cưới, lì xì nhầm phong bì','Xe cộ, đi lại':'dắt nhầm xe, hết xăng giữa đường, đi nhờ người lạ','Hiểu lầm hài hước':'nghe nhầm, nhận nhầm, sĩ diện không chịu nói thật','Chuyện hồi đi học':'chép bài, họp phụ huynh, thầy cô bắt quả tang','Người lạ tử tế':'bác xe ôm, người trả ví, chỗ trú mưa'})
  const chu=(e,t)=>{e.firstChild.textContent=t},an=(...a)=>a.forEach(x=>x.hidden=true)
- document.title='Chuyện du học, một người kể';document.querySelector('#dau span').textContent='CHUYỆN DU HỌC';0
- const h=document.querySelector('section[data-b="1"] h2'),a=document.createElement('a');a.href='/ke-chuyen';a.textContent='‹ Các kiểu kể chuyện khác';a.style.cssText='display:inline-block;padding:4px 0 12px;font-weight:700;color:var(--do);text-decoration:none';h.before(a);h.textContent='Chuyện du học, một người kể';h.nextElementSibling.textContent='Phim ngắn khung dọc cho TikTok và Facebook. Chép câu lệnh, dán vào ChatGPT, rồi chép kịch bản nó viết sang bước 2.'
+ document.title='Chuyện đời sống, một người kể';document.querySelector('#dau span').textContent='CHUYỆN ĐỜI SỐNG';0
+ const h=document.querySelector('section[data-b="1"] h2'),a=document.createElement('a');a.href='/ke-chuyen';a.textContent='‹ Các kiểu kể chuyện khác';a.style.cssText='display:inline-block;padding:4px 0 12px;font-weight:700;color:var(--do);text-decoration:none';h.before(a);h.textContent='Chuyện đời sống, một người kể';h.nextElementSibling.textContent='Phim ngắn khung dọc cho TikTok và Facebook. Chép câu lệnh, dán vào ChatGPT, rồi chép kịch bản nó viết sang bước 2.'
  an($('chonkieu'),$('chonkieu').previousElementSibling,$('l1'),$('l4'),$('chonk'),$('khung').parentNode);$('khung').parentNode.parentNode.style.gridTemplateColumns='1fr'
- chu($('dong').parentNode,'Chủ đề');chu($('dai').parentNode,'Phim dài');$('ytuong').placeholder='Ví dụ: lần đầu đi làm thêm, nghe nhầm lời ông chủ'
+ chu($('dong').parentNode,'Chủ đề');chu($('dai').parentNode,'Phim dài');$('ytuong').placeholder='Ví dụ: lập nhóm kể xấu hàng xóm, rồi nhắn nhầm nhóm'
  $('dai').replaceChildren(...[[1,'Khoảng 1 phút'],[1.5,'Khoảng 1 phút rưỡi'],[2,'Khoảng 2 phút'],[3,'Khoảng 3 phút'],[5,'Khoảng 5 phút']].map(([v,t])=>new Option(t,v)));$('dai').value=1.5;$('khung').value='doc';$('nhac').value='nhe_nhang'
  $('l2').innerHTML='Chép câu lệnh viết phim<small>Dán vào ChatGPT, nó viết luôn một kịch bản hoàn chỉnh.</small>';$('l5').innerHTML='Chép lệnh sửa cho hay hơn<small>Dán ngay sau khi nó viết xong, nếu bạn thấy còn nhạt.</small>';$('l3').innerHTML='Chép lệnh gợi ý 10 chuyện<small>Chưa biết kể gì thì dùng nút này, rồi nhắn số chuyện bạn thích.</small>';$('hoc').querySelector('summary').textContent='Học cách kể từ video đang hot'}
 Object.keys(DONG).forEach(k=>$('dong').add(new Option(k,k)))
@@ -367,13 +367,13 @@ KỂ: Rồi tôi bước ra, để lại chiếc điện thoại đang ghi âm. 
 ${DUNGDUOC}
 
 TRẢ VỀ: chỉ kịch bản, trong một khối mã, không giải thích.${ph>1?` Chia làm ${ph} phần, mỗi phần khoảng ${Math.round(chu/ph)} chữ lời kể. Viết xong một phần thì dừng, cuối phần đó ghi dòng "# HẾT PHẦN 1/${ph}, NHẮN TIẾP" (đổi số theo phần), tôi nhắn "tiếp" thì viết phần sau. Các dòng TÊN, KIỂU, KHUNG, NGƯỜI KỂ chỉ ghi ở phần 1. Dòng KẾT chỉ ghi ở phần cuối.`:''} Sau dòng KẾT thêm dòng BÀI ĐĂNG: gồm 2 câu gợi tò mò và 5 hashtag.`}
-// ---- câu lệnh riêng cho chuyện du học
+// ---- câu lệnh riêng cho chuyện đời sống, một người kể
 let MAU_DH='',DS_DH=[];if(DH)fetch('/kt/mau_du_hoc.txt').then(r=>r.ok?r.text():'').then(t=>MAU_DH=t.trim()).catch(()=>{})
-const NHOM_DH=()=>KHO.filter(x=>x[0]==='DU HỌC').flatMap(x=>x[1].map(y=>y[1])).concat('Mẹ quê','Bác sĩ','Y tá','Bé gái').join(', ')
-const NOI_DH=()=>Object.entries(NOI).filter(([k])=>k.startsWith('cu/')||['phong_benh_vip','quan_ca_phe','van_phong'].includes(k)).map(x=>x[1][0]).join(', ')
+const NHOM_DH=()=>['Bạn cùng phòng','Bố quê','Mẹ quê','Cô hàng xóm','Ông hàng xóm','Nữ chính nghèo','Trợ lý','Bảo vệ','Bác sĩ','Y tá','Bé gái'].concat(KHO.filter(x=>x[0]==='DU HỌC').flatMap(x=>x[1].map(y=>y[1])).filter(x=>/ở phòng/.test(x))).join(', ')
+const NOI_DH=()=>Object.entries(NOI).filter(([k])=>k.startsWith('cu/')&&!/^cu\/(pho_dai|pho_dai_ngay|phong_tro_dai|phong_tro_dai_dem|quan_an_dai|cho_dem|san_ga|ky_tuc_xa)$/.test(k)||['phong_benh_vip','quan_ca_phe','van_phong'].includes(k)).map(x=>x[1][0]).join(', ')
 const deDH=()=>{const d=$('dong').value,y=$('ytuong').value.trim(),cu=[...new Set(DS_DH)].slice(0,20);return (d&&DONG[d]?`CHỦ ĐỀ: ${d} (ví dụ: ${DONG[d]})`:'CHỦ ĐỀ: bạn tự chọn một chuyện nhỏ, đời thường, ít người kể.')+(y?`\nCHUYỆN TÔI MUỐN KỂ: ${y}`:'')+(cu.length?`\nĐÃ LÀM RỒI, đừng lặp lại: ${cu.join('; ')}.`:'')}
 const HON_DH=`CHUYỆN PHẢI NHƯ THẾ NÀO
-- Chuyện mà ai từng đi du học nghe xong cũng nói "đúng rồi, tao cũng bị". Bắt đầu từ một tình huống nhiều người gặp thật: nghe nhầm tiếng, gọi nhầm món, chia tiền điện, đổ rác, mẹ gọi video, bị bắt quả tang nói xấu bằng tiếng Việt.
+- Chuyện mà ai nghe xong cũng nói "đúng rồi, tao cũng bị". Bắt đầu từ một tình huống nhiều người gặp thật: nhắn nhầm nhóm, cho vay ngại đòi, nhận nhầm người quen, chia tiền điện, mẹ gọi video, đi ăn quên mang ví.
 - Buồn cười là chính, vì "tôi" sĩ diện, giấu dốt hoặc phán sớm. Có thể ấm một chút ở cuối, KHÔNG bắt buộc, không cố làm người ta khóc.
 - KHÔNG viết kiểu cảm động dàn dựng: người âm thầm hy sinh rồi cuối phim mới lộ, kỷ vật của người đã mất, bệnh tật, quyển sổ bí mật, người lạ tốt bụng theo dõi giúp đỡ. Nghe là biết bịa.
 - Cả phim chỉ một tình huống, để nó rắc rối dần lên hai ba nấc. Không nhảy sang chuyện khác.
@@ -381,9 +381,9 @@ const HON_DH=`CHUYỆN PHẢI NHƯ THẾ NÀO
 - Lời người này đáp người kia phải như ngoài đời: ngắn, tỉnh bơ, không triết lý. Không giảng đạo lý, không rút bài học.
 - "Tôi" chỉ kể điều mình thấy, mình làm hoặc được người khác nói lại.
 - Không có người giàu giấu mặt, không trả thù, không kẻ ác. Không chê ngoại hình, vùng miền hay dân tộc nào.
-- Không bịa luật, học phí, mức lương, tên trường. Không quảng cáo, không hứa thu nhập, không mời đi du học.`
+- Không bịa luật, giá cả, mức lương, cách chữa bệnh. Không lấy tên người thật, cơ sở thật. Không quảng cáo, không hứa thu nhập.`
 const lenhDH=()=>{const p=+$('dai').value,chu=Math.round(p*280/10)*10,cau=Math.round(chu/12),canh=p<=1?'4 đến 6':p<=1.5?'5 đến 8':p<=2?'7 đến 10':p<=3?'9 đến 13':'14 đến 20',lat=p<=1.5?'một cú lật ở gần cuối':p<=3?'một bất ngờ nhỏ ở giữa và một cú lật ở gần cuối':'khoảng mỗi phút một bất ngờ nhỏ và một cú lật lớn ở gần cuối',phut=String(p).replace('.',',')
-return `Bạn viết phim ngắn hoạt hình cho kênh "Chuyện du học" trên TikTok và Facebook: chuyện đời thường của du học sinh Việt Nam ở Đài Loan, do MỘT NGƯỜI kể, xưng "tôi". Hãy viết một kịch bản dài khoảng ${phut} phút, tức khoảng ${chu} chữ lời kể, khoảng ${cau} câu KỂ, ${canh} cảnh, có ${lat}. Viết ĐỦ số chữ.
+return `Bạn viết phim ngắn hoạt hình cho kênh "Kẻ buôn chuyện" trên TikTok và Facebook: chuyện đời sống thường ngày của người Việt, do MỘT NGƯỜI kể, xưng "tôi". Hãy viết một kịch bản dài khoảng ${phut} phút, tức khoảng ${chu} chữ lời kể, khoảng ${cau} câu KỂ, ${canh} cảnh, có ${lat}. Viết ĐỦ số chữ.
 
 NẾU Ở TRÊN tôi đã chọn một chuyện trong danh sách bạn gợi ý, hoặc bạn vừa phân tích một video và tôi đã chọn truyện, thì viết đúng chuyện đó.
 ${deDH()}
@@ -432,16 +432,16 @@ ${DUNGDUOC}
 TRẢ VỀ: chỉ kịch bản trong MỘT khối mã, không giải thích. Ngay sau dòng KẾT, vẫn trong khối mã, thêm:
 BÀI ĐĂNG:
 FACEBOOK: 3 đến 5 câu kể như tâm sự, không lộ cú lật, câu cuối hỏi người đọc, ghi "(Câu chuyện hư cấu)".
-TIKTOK: 1 câu ngắn gợi tò mò, kèm 5 hashtag.`.replace('VAO_','VÀO')}
-const lenhYDH=()=>`Bạn viết phim ngắn hoạt hình cho kênh "Chuyện du học" trên TikTok và Facebook: chuyện đời thường của du học sinh Việt Nam ở Đài Loan, một người kể, xưng "tôi", mỗi phim khoảng ${String($('dai').value).replace('.',',')} phút.
+TIKTOK: 1 câu ngắn gợi tò mò, kèm 5 hashtag: #kebuonchuyen #chuyendoi và 3 thẻ đúng nội dung chuyện.`.replace('VAO_','VÀO')}
+const lenhYDH=()=>`Bạn viết phim ngắn hoạt hình cho kênh "Kẻ buôn chuyện" trên TikTok và Facebook: chuyện đời sống thường ngày của người Việt, một người kể, xưng "tôi", mỗi phim khoảng ${String($('dai').value).replace('.',',')} phút.
 
 ${deDH()}
 
 ${HON_DH}
 
 Hãy gợi ý 10 chuyện khác hẳn nhau. Mỗi chuyện 3 dòng: tên phim; chuyện gì xảy ra; câu chốt buồn cười ở cuối. Viết như kể cho bạn nghe, không viết như quảng cáo phim.
-VÍ DỤ ĐÚNG KIỂU (đã làm rồi, đừng dùng lại): hai thằng đứng ga chê anh bên cạnh bằng tiếng Việt, điện thoại anh ấy kêu: "Alo, mẹ ạ?"
-VÍ DỤ SAI KIỂU: đêm nào bà chủ cũng cho cơm thừa, hóa ra bà nấu riêng cho tôi.
+VÍ DỤ ĐÚNG KIỂU (đã làm rồi, đừng dùng lại): tôi lập nhóm riêng kể xấu cô hàng xóm, hóa ra cô ngồi trong nhóm từ ngày đầu, thả tim từng câu.
+VÍ DỤ SAI KIỂU: ngày nào bà bán xôi cũng cho thêm, hóa ra tôi giống người con đã mất của bà.
 Tự bỏ ngay chuyện nào nghe sướt mướt hoặc khó tin. Nói thêm chuyện nào nhiều người gặp nhất. CHƯA viết kịch bản. Tôi sẽ nhắn số chuyện tôi chọn, rồi gửi câu lệnh viết phim.`
 const lenhSuaDH=()=>`Hãy đóng vai người đang lướt TikTok, chưa biết gì về câu chuyện. Đọc lại kịch bản vừa viết ở trên.
 
@@ -453,7 +453,7 @@ BƯỚC 3. Viết lại TOÀN BỘ kịch bản cho mục nào cũng từ 8 đi�
 const soPhan=()=>{if(DH)return 1;const p=+$('dai').value;return p<5?1:kieu==='ke'?Math.ceil(Math.round(p*285)/700):Math.ceil(p/3.2)}
 let kieu='thoai';const nhanTap=()=>{const n=soTap(),o=$('tap'),c=o.value;if(o.length!==n){o.replaceChildren();for(let i=1;i<=n;i++)o.add(new Option('Tập '+i+(i===n&&n>1?' (tập cuối)':''),i));o.value=+c&&+c<=n?c:1}const dat=(i,s)=>{const e=$(i);if(e)e.textContent=s};$('nhantap').hidden=n===1;dat('sbo',n);$('l1').hidden=n===1;dat('stap',o.value);const f=soPhan();dat('sphan',f>1?` AI viết làm ${f} phần: xong mỗi phần thì nhắn "tiếp", rồi dán đủ ${f} phần vào bước 2.`:'')},datKieu=k=>{kieu=k;for(const x of $('chonkieu').children)x.setAttribute('aria-pressed',String(x.dataset.k===k));$('l3').hidden=k==='ke'&&!DH;nhanTap()}
 async function chep(t,b){let ok=1;try{await navigator.clipboard.writeText(t)}catch{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();ok=document.execCommand('copy');a.remove()}const n=b.dataset.n||(b.dataset.n=b.innerHTML);b.textContent=ok?'Đã chép':'Máy không cho chép, hãy thử lại';if(ok)noi('Đã chép. Mở AI rồi dán vào');setTimeout(()=>{b.innerHTML=n;nhanTap()},2600)}
-$('l1').onclick=()=>chep(lenhA(),$('l1'));$('l2').onclick=()=>chep(DH?lenhDH():kieu==='ke'?lenhK(0):lenhB(),$('l2'));$('l4').onclick=()=>chep(lenhK(1),$('l4'));$('l5').onclick=()=>chep(DH?lenhSuaDH():lenhCham(),$('l5'));$('l6').onclick=()=>{if(!$('hotloi').value.trim()&&!$('hotlink').value.trim())return noi('Dán link hoặc lời phim trước');chep(DH?lenhHoc().replace('NGHĨ 5 TRUYỆN MỚI cho người Việt Nam','NGHĨ 5 TRUYỆN MỚI về du học sinh Việt Nam ở Đài Loan, đời thường, buồn cười, không có kẻ ác, không sướt mướt,').replace(/tiền nhà, họ hàng[^.]*\./,'đi làm thêm, bạn cùng phòng, lớp học, gọi điện về nhà.').replace('độ hả dạ','độ đời thường'):lenhHoc(),$('l6'))}
+$('l1').onclick=()=>chep(lenhA(),$('l1'));$('l2').onclick=()=>chep(DH?lenhDH():kieu==='ke'?lenhK(0):lenhB(),$('l2'));$('l4').onclick=()=>chep(lenhK(1),$('l4'));$('l5').onclick=()=>chep(DH?lenhSuaDH():lenhCham(),$('l5'));$('l6').onclick=()=>{if(!$('hotloi').value.trim()&&!$('hotlink').value.trim())return noi('Dán link hoặc lời phim trước');chep(DH?lenhHoc().replace('NGHĨ 5 TRUYỆN MỚI cho người Việt Nam','NGHĨ 5 TRUYỆN MỚI về đời sống thường ngày của người Việt, buồn cười, không có kẻ ác, không sướt mướt,').replace(/tiền nhà, họ hàng[^.]*\./,'hàng xóm, họ hàng, công ty, nhóm chat, chợ búa, gọi điện về nhà.').replace('độ hả dạ','độ đời thường'):lenhHoc(),$('l6'))}
 $('layloi').onclick=async()=>{const u=$('hotlink').value.trim(),b=$('layloi');if(!/^https?:/.test(u))return noi('Dán link phim trước');const o=$('loibao'),ghi=s=>{o.hidden=!s;o.textContent=s};b.disabled=true;b.textContent='Đang lấy…';ghi('Đang lấy lời. Phim dài có thể mất vài phút, hãy giữ trang này mở.');try{const x=await window.layLoiVideo(u,s=>{b.textContent='Đang chép '+Math.floor(s/60)+':'+String(s%60).padStart(2,'0')});$('hotloi').value=x;ghi('Đã lấy '+x.split(/\s+/).length+' chữ. Bấm Chép lệnh học phim.')}catch(e){ghi(e.message+' Có thể tự dán lời vào ô trên, hoặc dùng link YouTube với Gemini.')}b.disabled=false;b.textContent='Lấy lời'};$('l3').onclick=()=>chep(DH?lenhYDH():lenhC(),$('l3'));for(const x of $('chonkieu').children)x.onclick=()=>{datKieu(x.dataset.k);luu()};window.LENH={lenhA,lenhB,lenhC,lenhK,lenhHoc,lenhCham}
 // ---- kịch bản + xem trước
 DUONG=n=>'/kt/nen/'+n+'.jpg'
